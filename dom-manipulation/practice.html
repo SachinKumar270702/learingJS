@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Practice Exercises</title>
+    <link rel="stylesheet" href="practice-style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 id="main-heading">DOM Manipulation Practice</h1>
+        <p id="description">Practice your DOM skills with these exercises</p>
+
+        <!-- Section for basic exercises -->
+        <div id="content">
+            <h2>Practice Area</h2>
+            <p id="output">This text will be changed</p>
+
+            <div class="box" id="special">
+                <p id="text1">First text</p>
+                <p id="text2" class="hidden">Second text (hidden)</p>
+            </div>
+
+            <ul id="list">
+                <li class="item" id="item1">Item 1</li>
+                <li class="item" id="item2">Item 2</li>
+                <li class="item" id="item3">Item 3</li>
+            </ul>
+
+            <div id="parent-container">
+                <div id="child">Child element</div>
+                <div>Another child</div>
+                <div id="remove-me">Remove this element</div>
+            </div>
+
+            <div id="hover-box" class="box">Hover over me!</div>
+
+            <div class="color-box">Color Box 1</div>
+            <div class="color-box">Color Box 2</div>
+            <div class="color-box">Color Box 3</div>
+        </div>
+
+        <!-- Interactive elements -->
+        <div class="interactive-section">
+            <h2>Interactive Elements</h2>
+
+            <button id="btn1">Click Me!</button>
+            <button id="submit-btn" disabled>Submit</button>
+
+            <div class="input-group">
+                <label for="text-input">Type something:</label>
+                <input type="text" id="text-input">
+                <div id="display"></div>
+            </div>
+
+            <div class="input-group">
+                <label for="username">Username:</label>
+                <input type="text" id="username">
+            </div>
+
+            <a href="https://example.com" id="my-link">Example Link</a>
+
+            <div class="image-container">
+                <img id="my-image" src="https://via.placeholder.com/150" alt="Placeholder">
+            </div>
+        </div>
+
+        <!-- Menu for class manipulation -->
+        <nav id="menu">
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </nav>
+
+        <div id="footer">
+            <p>Footer content</p>
+        </div>
+    </div>
+
+    <!-- Link to your exercise file -->
+    <script src="dom-exercises.js"></script>
+</body>
+
+</html>
